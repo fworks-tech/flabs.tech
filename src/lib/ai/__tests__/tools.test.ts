@@ -219,9 +219,9 @@ describe("fetchUrlContent allowlist", () => {
     expect(result.content).toContain("atlas content");
   });
 
-  it("still allows apex flabs.tech and agenthood/hasheyes subdomains", async () => {
+  it("still allows apex flabs.tech and agenthood/chaintelescope subdomains", async () => {
     const { AUTHORIZED_URLS } = await loadTools();
-    const allowed = ["https://flabs.tech/x", "https://agenthood.flabs.tech/", "https://hasheyes.flabs.tech/"];
+    const allowed = ["https://flabs.tech/x", "https://agenthood.flabs.tech/", "https://chaintelescope.flabs.tech/"];
     for (const url of allowed) {
       expect(AUTHORIZED_URLS.some((re: RegExp) => re.test(url))).toBe(true);
     }
