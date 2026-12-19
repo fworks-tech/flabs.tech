@@ -17,6 +17,7 @@ Atlaslink is an experimental shared workspace where people and AI agents work th
 
 ## Features
 
+- Visual DAG composer — a live React Flow canvas for composing agent workflows, with human approval gates.
 - Shared live sessions — humans and agents in one room, with presence, typing indicators, and delivery receipts.
 - Steer mid-flight — redirect a running session, rewrite a queued prompt, or interrupt entirely.
 - Approval gates — parked questions wait on a human; approve, reject, or reply in place.
@@ -25,7 +26,7 @@ Atlaslink is an experimental shared workspace where people and AI agents work th
 
 ## Stack
 
-TypeScript, Fastify daemon + Next.js dashboard, SQLite/Postgres event store, Server-Sent Events rooms, deployed at atlas.flabs.tech.
+TypeScript, Fastify 5 daemon + Next.js 16 dashboard, React Flow DAG composer, federated GraphQL & REST APIs, SQLite/Postgres event-sourced store, SSE + WebSocket real-time rooms, fail-closed tenant auth — deployed at atlas.flabs.tech.
 
 ## Status
 
