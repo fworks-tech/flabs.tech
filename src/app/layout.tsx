@@ -1,4 +1,5 @@
 import "@mantine/core/styles.css";
+import "@mantine/carousel/styles.css";
 import "@/styles/custom.css";
 
 import { ColorSchemeScript, mantineHtmlProps } from "@mantine/core";
