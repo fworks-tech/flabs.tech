@@ -20,7 +20,7 @@ export async function ProjectsList({ range, exclude }: ProjectsListProps) {
     : allProjects;
 
   return (
-    <Stack gap="xl" mb="40" px="lg">
+    <Stack gap="xl" mb="40" px={{ base: "xs", sm: "lg" }}>
       {displayed.map((project, index) => (
         <ProjectCard
           priority={index < 2}

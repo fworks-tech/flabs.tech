@@ -96,8 +96,8 @@ export default function RootLayout({
 
           <SkipLink />
           <Header />
-          <main 
-            style={{ flex: 1, width: "100%", padding: "var(--mantine-spacing-lg)" }}
+          <main
+            style={{ flex: 1, width: "100%" }}
             id="main-content"
           >
             {children}

@@ -82,34 +82,21 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        I&apos;m a Full Stack Web Developer & AI Engineer with 10+ years of experience across
-        frontend, backend, testing, and DevOps. I&apos;ve shipped products for companies in the US, Europe, and
-        Brazil, always balancing solid architecture with real‑world delivery.
-        <br />
-        <br />
         On the backend, I design and build production GraphQL APIs and federated architectures with
-        TypeScript and Node.js. I&apos;ve engineered AI‑powered checkout systems for major US telecom
-        partners using Apollo Federation and WunderGraph, handling 1,000+ transactions per day with
-        CI‑enforced contracts and New Relic observability. I also contributed to a reusable AI agent
-        skills repository that standardized workflow automations across multiple client integrations,
-        reducing new project onboarding time by 40%.
+        TypeScript and Node.js — including AI-powered checkout systems for major US telecom partners
+        (Apollo Federation/WunderGraph, 1,000+ transactions/day, CI-enforced contracts, New Relic).
+        A reusable AI-agent skills repository I contributed to also cut new project onboarding by 40%.
         <br />
         <br />
-        On the frontend, I have deep experience building modern React and Next.js applications for
-        e‑commerce, enterprise dashboards, and complex form workflows. I&apos;ve led Core Web Vitals and
-        SEO improvements, implemented WCAG 2.1 AA accessibility, and created reusable component
-        systems using TypeScript, Storybook, Jest, and Playwright.
-        <br />
-        <br />I also build agentic AI systems and tooling. Agenthood is my open‑source multi‑agent
-        framework where a squad of specialized agents enforce engineering standards, review code and
-        commits, manage multi‑tier memory, and run autonomously via a TypeScript CLI.
-        The project includes a browser‑based Studio playground with SSE streaming, 6 providers,
-        and server‑side rate limiting.
+        On the frontend, I build React/Next.js applications for e-commerce, enterprise dashboards, and
+        complex form workflows — leading Core Web Vitals/SEO improvements, WCAG 2.1 AA accessibility,
+        and reusable component systems (TypeScript, Storybook, Jest, Playwright).
         <br />
         <br />
-        My best work happens where scalable GraphQL backends, high‑quality React frontends, and AI
-        agents meet — designing contracts, building the systems behind them, and shaping the UX that
-        teams and users actually rely on every day.
+        Lately I build agentic AI systems: Agenthood is my open-source multi-agent framework with
+        specialized agents enforcing standards, reviewing code and commits, multi-tier memory, and an
+        autonomous TypeScript CLI plus a browser Studio (SSE streaming, 6 providers). My best work sits
+        where scalable GraphQL backends, quality React frontends, and AI agents meet.
       </>
     ),
   },

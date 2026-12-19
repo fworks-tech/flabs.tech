@@ -164,6 +164,7 @@ export const Header = () => {
       {/* Mobile: hamburger menu replaces floating pill + floating ThemeToggle */}
       <div className={styles.mobileMenuTrigger}>
         <Popover
+          id="mobile-navigation-menu"
           opened={menuOpen}
           onChange={setMenuOpen}
           position="bottom-end"
@@ -178,6 +179,7 @@ export const Header = () => {
               size="lg"
               aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
               aria-haspopup="menu"
+              aria-expanded={menuOpen}
               onClick={() => setMenuOpen((o) => !o)}
               className={styles.hamburgerButton}
             >

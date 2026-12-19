@@ -2,6 +2,7 @@
 
 import { Anchor, Avatar, Badge, Group, Stack, Text } from "@mantine/core";
 import { Carousel } from "@mantine/carousel";
+import Image from "next/image";
 import Link from "next/link";
 import styles from "./ProjectCard.module.scss";
 
@@ -43,13 +44,16 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
         <Carousel withIndicators height={300}>
           {images.map((image, i) => (
             <Carousel.Slide key={i}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={image}
-                alt={`Screenshot of ${title} - project showcase image`}
-                fetchPriority={priority && i === 0 ? "high" : "auto"}
-                style={{ width: "100%", height: "100%", objectFit: "cover" }}
-              />
+              <div style={{ position: "relative", width: "100%", height: "100%" }}>
+                <Image
+                  src={image}
+                  alt={`Screenshot of ${title} - project showcase image`}
+                  fill
+                  priority={priority && i === 0}
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  style={{ objectFit: "cover" }}
+                />
+              </div>
             </Carousel.Slide>
           ))}
         </Carousel>
