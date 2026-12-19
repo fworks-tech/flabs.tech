@@ -12,7 +12,7 @@ Learn more at [flabs.tech/about](https://flabs.tech/about).
 
 ### Featured Open Source Work
 
-- **[agenthood](https://github.com/fworks-tech/agenthood)** — a society of 18 specialized AI agents with impeccable standards. Enforces engineering standards, reviews code and commits, manages multi-tier memory, and runs autonomously via a TypeScript CLI. Ships as an [npm package](https://www.npmjs.com/package/agenthood), a VS Code extension, and an Academy. Live at [agenthood.flabs.tech](https://agenthood.flabs.tech).
+- **[agenthood](https://github.com/fworks-tech/agenthood)** — a society of 20 specialized AI agents with impeccable standards. Enforces engineering standards, reviews code and commits, manages multi-tier memory, and runs autonomously via a TypeScript CLI. Ships as an [npm package](https://www.npmjs.com/package/agenthood), a VS Code extension, and an Academy. Live at [agenthood.flabs.tech](https://agenthood.flabs.tech).
 - **[agenthood-site](https://github.com/fworks-tech/agenthood-site)** — the Agenthood marketing site, including the Studio chat playground with SSE streaming, 6-provider routing, BYOK, and a runtime dashboard.
 - **[flabs.tech](https://github.com/fworks-tech/flabs.tech)** — this portfolio: Next.js 16, MDX blog, dynamic OG images, WCAG 2.1 AA, Vitest + Playwright E2E, and Lighthouse CI.
 - **[arxiv-manager](https://github.com/fworks-tech/arxiv-manager)** — an AI-powered assistant that generates challenging visual-reasoning Q&A tasks from scientific figures, with a 7-agent pipeline and CRAG architecture.

@@ -7,7 +7,6 @@ const person: Person = {
   role: "Senior Full-Stack & AI Engineer",
   avatar: "/images/avatar.webp",
   email: "fritzelborges@gmail.com",
-  resume: "/resume.pdf",
   location: "America/Sao_Paulo",
   city: "Joinville, Brazil",
   languages: ["English (C2)", "Portuguese (native)"],
@@ -95,7 +94,7 @@ const about: About = {
         <br />
         Lately I build agentic AI systems: Agenthood is my open-source multi-agent framework with
         specialized agents enforcing standards, reviewing code and commits, multi-tier memory, and an
-        autonomous TypeScript CLI plus a browser Studio (SSE streaming, 6 providers). My best work sits
+        autonomous TypeScript CLI plus a browser Studio (SSE streaming, 7 providers). My best work sits
         where scalable GraphQL backends, quality React frontends, and AI agents meet.
       </>
     ),

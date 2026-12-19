@@ -54,6 +54,16 @@ const nextConfig = {
     compiler: "modern",
     silenceDeprecations: ["legacy-js-api"],
   },
+  // Project renamed HashEyes -> ChainTelescope (repo + slug)
+  async redirects() {
+    return [
+      {
+        source: "/projects/hasheyes",
+        destination: "/projects/chaintelescope",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default withBundleAnalyzer(withMDX(nextConfig));

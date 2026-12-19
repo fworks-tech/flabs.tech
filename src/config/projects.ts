@@ -13,7 +13,7 @@ export const mdxSlugByRepo: Record<string, string> = {
   "flabs.tech": "flabs-tech",
   agenthood: "agenthood",
   "agenthood-site": "agenthood-site",
-  hasheyes: "hasheyes",
+  chaintelescope: "chaintelescope",
   logroute: "logroute",
 };
 
@@ -28,6 +28,6 @@ export const defaultFeaturedRepos: string[] = [
   "flabs.tech",
   "agenthood",
   "agenthood-site",
-  "hasheyes",
+  "chaintelescope",
   "logroute",
 ];
