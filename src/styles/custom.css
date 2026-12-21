@@ -13,6 +13,16 @@ html {
   scroll-padding-bottom: 80px;
 }
 
+/* Page gutters: generous on desktop, tight on narrow phones (320px usable) */
+main#main-content {
+  padding: var(--mantine-spacing-lg);
+}
+@media (max-width: 480px) {
+  main#main-content {
+    padding: var(--mantine-spacing-sm);
+  }
+}
+
 
 
 /* ============================================================================

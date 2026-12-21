@@ -83,16 +83,6 @@ export default function About() {
                     </Button>
                   ),
               )}
-            {person.resume && (
-              <Button
-                component="a"
-                href={person.resume}
-                variant="light"
-                size="sm"
-              >
-                Download CV
-              </Button>
-            )}
             <Button
               component="a"
               href="https://github.com/sponsors/fworks-tech"

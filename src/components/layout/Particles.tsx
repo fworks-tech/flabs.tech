@@ -50,7 +50,9 @@ export default function Particles({
   const mousePosition = useMousePosition();
   const mouse = useRef<{ x: number; y: number }>({ x: 0, y: 0 });
   const canvasSize = useRef<{ w: number; h: number }>({ w: 0, h: 0 });
-  const dpr = typeof window !== 'undefined' ? window.devicePixelRatio : 1;
+  // Cap DPR at 2: the 120 soft dots/comets look identical, but a DPR-3 phone
+  // canvas would otherwise rasterize 9x the CSS pixels every frame.
+  const dpr = typeof window !== 'undefined' ? Math.min(window.devicePixelRatio || 1, 2) : 1;
   const rafId = useRef<number>(0);
   const comet = useRef<Comet | null>(null);
   const cometTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -304,7 +306,9 @@ export default function Particles({
 
     const sync = (): void => {
       if (cometTimer.current) clearTimeout(cometTimer.current);
-      if (media.matches) {
+      // Hidden tab: don't spawn comets nobody can see (rAF is paused there,
+      // so a background comet would just freeze mid-flight until return).
+      if (media.matches || document.hidden) {
         comet.current = null;
         return;
       }
@@ -313,9 +317,11 @@ export default function Particles({
 
     sync();
     media.addEventListener('change', sync);
+    document.addEventListener('visibilitychange', sync);
     return () => {
       if (cometTimer.current) clearTimeout(cometTimer.current);
       media.removeEventListener('change', sync);
+      document.removeEventListener('visibilitychange', sync);
     };
   }, [comets, spawnComet]);
 

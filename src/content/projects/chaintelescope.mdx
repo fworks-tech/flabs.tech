@@ -1,21 +1,21 @@
 ---
-title: "HashEyes — Crypto Intelligence Workspace"
+title: "ChainTelescope — Crypto Intelligence Platform"
 publishedAt: "2026-07-01"
-summary: "A Streamlit-powered crypto dashboard that consolidates market KPIs, trend analysis, risk panels, alerts, news aggregation, and newsletter flows into a single intelligence workspace."
+summary: "Crypto and market intelligence platform with live price trends, watchlists, threshold alerts, RSS news, risk panels, and a dashboard-grounded AI assistant — Python/Streamlit app being ported to a Hapi.js/TypeScript API with a React 19 + Vite client."
 images: []
 tag: "Fintech"
-tags: ["Python", "Streamlit", "Plotly", "Data Visualization", "Cryptocurrency", "Dashboard"]
+tags: ["Python", "Streamlit", "TypeScript", "React", "Hapi.js", "Vite", "Cryptocurrency", "Dashboard"]
 team: []
-link: "https://github.com/fworks-tech/hasheyes"
+link: "https://github.com/fworks-tech/chaintelescope"
 ---
 
 ## Overview
 
-HashEyes (formerly ChainTelescope) is a modern command center for crypto intelligence — built to transform noisy market data into practical decisions. What started as the Jupyter-Crypto-Wizard notebook suite has evolved into a production Streamlit application with modular architecture, multi-provider fallback ingestion, and an in-app AI assistant grounded in live dashboard context.
+ChainTelescope is a crypto and market intelligence platform — built to transform noisy market data into practical decisions. What started as the Jupyter-Crypto-Wizard notebook suite evolved into a production Streamlit application with modular architecture, multi-provider fallback ingestion, and an in-app AI assistant grounded in live dashboard context. The Streamlit app is now being ported screen by screen to a Hapi.js/TypeScript API and a React 19 + Vite client (pnpm monorepo).
 
-**Stack:** Python 3.11 · Streamlit · Plotly · pandas · feedparser · loguru · tenacity · MIT License
+**Stack:** Python · Streamlit · Plotly · pandas (reference app) → Hapi.js + TypeScript API · React 19 · Vite client · MIT License
 
-**Links:** [hasheyes.flabs.tech](https://hasheyes.flabs.tech) · [GitHub](https://github.com/fworks-tech/hasheyes)
+**Links:** [chaintelescope.flabs.tech](https://chaintelescope.flabs.tech) · [GitHub](https://github.com/fworks-tech/chaintelescope)
 
 ## Features
 
@@ -23,7 +23,8 @@ HashEyes (formerly ChainTelescope) is a modern command center for crypto intelli
 - **Price Trend Charts** — Interactive Plotly charts with configurable market sources (Binance, CoinGecko, Coinbase) and automatic mock fallback
 - **Risk Panels** — Bar chart visualization of volatility and risk scores, adjustable by time window
 - **Alert System** — Rule-driven alerts with drawdown and momentum threshold evaluation against live price series
-- **News Aggregation** — RSS/Atom feed ingestion with normalized feed models and safe fallback content
+- **News Aggregation** — rights-gated RSS news ingestion (SEC + Federal Register) with normalized feed models and safe fallback content
+- **Paper Trading** — simulation-only trading in virtual USDT, so strategies can be tested without real funds
 - **AI Assistant** — GPT-powered chat panel grounded in the current dashboard snapshot (watchlist, KPIs, alerts, news) with safe local fallback when providers are unavailable
 - **Newsletter Flows** — Local subscription persistence with email validation and stub delivery architecture ready for scheduled generation
 
@@ -57,4 +58,4 @@ The in-app assistant provides short, context-grounded Q&A about the current watc
 
 ## Future Direction
 
-Near-term focus includes expanding market provider coverage, richer alert scoring with investor/developer signal inputs, scheduled newsletter generation and alert evaluation workers, and deeper AI assistant capabilities with tool use and retrieval over ingested datasets.
+Near-term focus includes completing the Hapi.js/TypeScript + React 19/Vite port screen by screen, expanding market provider coverage, richer alert scoring with investor/developer signal inputs, scheduled newsletter generation and alert evaluation workers, and deeper AI assistant capabilities with tool use and retrieval over ingested datasets.

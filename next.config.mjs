@@ -54,6 +54,26 @@ const nextConfig = {
     compiler: "modern",
     silenceDeprecations: ["legacy-js-api"],
   },
+  // Project renamed HashEyes -> ChainTelescope (repo + slug + subdomain)
+  async redirects() {
+    return [
+      // Old app subdomain now 404s on Vercel; if the domain points at this
+      // project, send it to the current ChainTelescope deployment. Host rule
+      // first so the original path is preserved across hosts; dots escaped
+      // because Next matches the host value as a regex.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "hasheyes\\.flabs\\.tech" }],
+        destination: "https://chaintelescope.flabs.tech/:path*",
+        permanent: true,
+      },
+      {
+        source: "/projects/hasheyes",
+        destination: "/projects/chaintelescope",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default withBundleAnalyzer(withMDX(nextConfig));

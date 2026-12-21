@@ -98,18 +98,19 @@ describe("ProjectCard", () => {
     );
     const imgs = container.querySelectorAll('img[alt^="Screenshot of"]');
     expect(imgs).toHaveLength(2);
-    expect(imgs[0]).toHaveAttribute("fetchpriority", "high");
-    expect(imgs[1]).toHaveAttribute("fetchpriority", "auto");
+    // next/image `priority` renders eager (no lazy loading); the rest lazy-load.
+    expect(imgs[0]).not.toHaveAttribute("loading", "lazy");
+    expect(imgs[1]).toHaveAttribute("loading", "lazy");
   });
 
-  it("leaves carousel images at auto priority by default", () => {
+  it("lazy-loads carousel images with responsive sizes by default", () => {
     const { container } = render(
       <ProjectCard {...defaultProps} images={["/img1.png"]} />,
       { wrapper: Wrapper },
     );
-    expect(container.querySelector('img[alt^="Screenshot of"]')).toHaveAttribute(
-      "fetchpriority",
-      "auto",
-    );
+    const img = container.querySelector('img[alt^="Screenshot of"]');
+    expect(img).not.toHaveAttribute("fetchpriority", "high");
+    expect(img).toHaveAttribute("loading", "lazy");
+    expect(img).toHaveAttribute("sizes");
   });
 });

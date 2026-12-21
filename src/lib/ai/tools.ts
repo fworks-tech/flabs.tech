@@ -7,7 +7,7 @@ import { logger } from "@/lib/logger";
 // ---------------------------------------------------------------------------
 // Authorized domains — only these URLs may be fetched by the web tool.
 // Keep this list tight: anything outside it is rejected at the gate.
-// `*.flabs.tech` subdomains are first-party (atlas, agenthood, hasheyes…).
+// `*.flabs.tech` subdomains are first-party (atlas, agenthood, chaintelescope…).
 // ---------------------------------------------------------------------------
 export const AUTHORIZED_URLS: RegExp[] = [
   /^https?:\/\/github\.com\/fworks-tech\/.+/i,

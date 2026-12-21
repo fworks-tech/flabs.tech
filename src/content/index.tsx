@@ -4,13 +4,12 @@ const person: Person = {
   firstName: "Fabio",
   lastName: "Borges",
   name: "Fabio Borges",
-  role: "Full Stack Web Developer & AI Engineer",
+  role: "Senior Full-Stack & AI Engineer",
   avatar: "/images/avatar.webp",
-  email: "",
-  resume: "/resume.pdf",
+  email: "fritzelborges@gmail.com",
   location: "America/Sao_Paulo",
   city: "Joinville, Brazil",
-  languages: ["English", "Portuguese"],
+  languages: ["English (C2)", "Portuguese (native)"],
 };
 
 const newsletter: Newsletter = {
@@ -40,7 +39,7 @@ const social: Social = [
   {
     name: "Email",
     icon: "email",
-    link: "https://github.com/fworks-tech",
+    link: "mailto:fritzelborges@gmail.com",
     essential: false,
   },
 ];
@@ -58,7 +57,7 @@ const home: Home = {
     href: "/projects",
   },
   subline:
-    "Full Stack Web Developer & AI Engineer with 10+ years of experience across frontend, backend, testing, and DevOps. I've shipped products for companies in the US, Europe, and Brazil, always balancing solid architecture with real‑world delivery.",
+    "Senior Full-Stack & AI Engineer with 10+ years of experience across frontend, backend, testing, cloud, and agentic AI systems. I've shipped products for companies in the US, Europe, and Brazil, always balancing solid architecture with real‑world delivery.",
 };
 
 const about: About = {
@@ -82,34 +81,21 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        I&apos;m a Full Stack Web Developer & AI Engineer with 10+ years of experience across
-        frontend, backend, testing, and DevOps. I&apos;ve shipped products for companies in the US, Europe, and
-        Brazil, always balancing solid architecture with real‑world delivery.
-        <br />
-        <br />
         On the backend, I design and build production GraphQL APIs and federated architectures with
-        TypeScript and Node.js. I&apos;ve engineered AI‑powered checkout systems for major US telecom
-        partners using Apollo Federation and WunderGraph, handling 1,000+ transactions per day with
-        CI‑enforced contracts and New Relic observability. I also contributed to a reusable AI agent
-        skills repository that standardized workflow automations across multiple client integrations,
-        reducing new project onboarding time by 40%.
+        TypeScript and Node.js — including AI-powered checkout systems for major US telecom partners
+        (Apollo Federation/WunderGraph, 1,000+ transactions/day, CI-enforced contracts, New Relic).
+        A reusable AI-agent skills repository I contributed to also cut new project onboarding by 40%.
         <br />
         <br />
-        On the frontend, I have deep experience building modern React and Next.js applications for
-        e‑commerce, enterprise dashboards, and complex form workflows. I&apos;ve led Core Web Vitals and
-        SEO improvements, implemented WCAG 2.1 AA accessibility, and created reusable component
-        systems using TypeScript, Storybook, Jest, and Playwright.
-        <br />
-        <br />I also build agentic AI systems and tooling. Agenthood is my open‑source multi‑agent
-        framework where a squad of specialized agents enforce engineering standards, review code and
-        commits, manage multi‑tier memory, and run autonomously via a TypeScript CLI.
-        The project includes a browser‑based Studio playground with SSE streaming, 6 providers,
-        and server‑side rate limiting.
+        On the frontend, I build React/Next.js applications for e-commerce, enterprise dashboards, and
+        complex form workflows — leading Core Web Vitals/SEO improvements, WCAG 2.1 AA accessibility,
+        and reusable component systems (TypeScript, Storybook, Jest, Playwright).
         <br />
         <br />
-        My best work happens where scalable GraphQL backends, high‑quality React frontends, and AI
-        agents meet — designing contracts, building the systems behind them, and shaping the UX that
-        teams and users actually rely on every day.
+        Lately I build agentic AI systems: Agenthood is my open-source multi-agent framework with
+        specialized agents enforcing standards, reviewing code and commits, multi-tier memory, and an
+        autonomous TypeScript CLI plus a browser Studio (SSE streaming, 7 providers). My best work sits
+        where scalable GraphQL backends, quality React frontends, and AI agents meet.
       </>
     ),
   },
@@ -128,98 +114,76 @@ const about: About = {
     title: "Technical skills",
     skills: [
       {
-        title: "Frontend",
+        title: "Languages & Frameworks",
         description: <></>,
         tags: [
           { name: "TypeScript", icon: "typescript" },
+          { name: "JavaScript" },
           { name: "React", icon: "react" },
           { name: "Next.js", icon: "nextjs" },
-          { name: "Vite" },
-          { name: "Tailwind CSS" },
-          { name: "MUI" },
-          { name: "Leaflet" },
-          { name: "Storybook" },
-        ],
-        images: [],
-      },
-      {
-        title: "Backend & APIs",
-        description: <></>,
-        tags: [
-          { name: "Python" },
-          { name: "FastAPI" },
           { name: "Node.js" },
-          { name: "Django" },
+          { name: "Python" },
           { name: "GraphQL", icon: "graphql" },
-          { name: "PostgreSQL" },
-          { name: "SQLite" },
-          { name: "MongoDB" },
+          { name: "Fastify" },
+          { name: "Hapi.js" },
+          { name: "FastAPI" },
+          { name: "C#" },
+          { name: ".NET" },
+          { name: "Java" },
         ],
         images: [],
       },
       {
-        title: "Web & Templating",
+        title: "AI & Agentic Systems",
         description: <></>,
         tags: [
-          { name: "HTMX" },
-          { name: "Jinja2" },
-          { name: "Apollo" },
-        ],
-        images: [],
-      },
-      {
-        title: "Python Ecosystem",
-        description: <></>,
-        tags: [
-          { name: "Typer" },
-          { name: "Rich" },
-          { name: "Pydantic" },
-          { name: "SQLModel" },
-          { name: "PyMuPDF" },
-          { name: "Pillow" },
-        ],
-        images: [],
-      },
-      {
-        title: "AI & Agents",
-        description: <></>,
-        tags: [
-          { name: "Claude AI" },
-          { name: "OpenCode" },
-          { name: "LangChain" },
-          { name: "HuggingFace" },
-          { name: "sentence-transformers" },
-          { name: "MCP" },
-          { name: "Groq" },
-          { name: "OpenAI" },
-          { name: "Ollama" },
-          { name: "Anthropic" },
+          { name: "LLMs" },
+          { name: "AI Agents" },
+          { name: "Multi-Agent Orchestration" },
+          { name: "RAG" },
           { name: "LanceDB" },
           { name: "Chroma" },
-          { name: "Tree-sitter" },
-          { name: "SSE" },
+          { name: "MCP" },
+          { name: "LangChain" },
+          { name: "Vercel AI SDK" },
+          { name: "Model Evaluation" },
         ],
         images: [],
       },
       {
-        title: "Testing",
+        title: "Cloud, Data & DevOps",
         description: <></>,
         tags: [
+          { name: "AWS" },
+          { name: "Docker" },
+          { name: "GitHub Actions" },
+          { name: "GitLab CI" },
+          { name: "CI/CD" },
+          { name: "PostgreSQL" },
+          { name: "MongoDB" },
+          { name: "DynamoDB" },
+          { name: "SQLite" },
+          { name: "Redis" },
+          { name: "New Relic" },
+          { name: "OpenTelemetry" },
+          { name: "Okta" },
+          { name: "Turborepo" },
+        ],
+        images: [],
+      },
+      {
+        title: "Testing & Standards",
+        description: <></>,
+        tags: [
+          { name: "Jest" },
           { name: "Vitest" },
           { name: "Playwright" },
-          { name: "pytest" },
-        ],
-        images: [],
-      },
-      {
-        title: "Cloud & DevOps",
-        description: <></>,
-        tags: [
-          { name: "Docker" },
-          { name: "Render" },
-          { name: "GitHub Actions" },
-          { name: "Vercel" },
-          { name: "AWS" },
+          { name: "React Testing Library" },
+          { name: "SonarQube" },
+          { name: "WCAG 2.1 AA" },
+          { name: "SEO" },
+          { name: "Clean Architecture" },
+          { name: "Performance Optimization" },
         ],
         images: [],
       },
@@ -232,14 +196,13 @@ const workExperience = {
     {
       company: "Micro1",
       timeframe: "Jun 2026 – Aug 2026",
-      role: "AI Trainer",
-      location: "Remote",
+      role: "AI Trainer & Model Evaluator",
+      location: "United States (remote)",
       type: "Part-time",
       achievements: [
-        "Applying subject matter expertise to support AI training pipelines.",
-        "Supporting the development of advanced AI systems by contributing expert feedback and domain-specific evaluation of model responses.",
+        "Evaluated LLM outputs, reviewed complex technical reasoning, and provided domain-specific software engineering feedback to improve frontier model performance and AI training pipelines.",
       ],
-      tags: [],
+      tags: ["LLMs", "RAG", "MCP", "Model Evaluation", "Technical Reasoning", "Python"],
       images: [],
     },
     {
@@ -249,13 +212,11 @@ const workExperience = {
       location: "United States (remote)",
       type: "Full-time",
       achievements: [
-        "Engineered automated AI checkout systems using GraphQL federation for major telecom partners, processing over 1,000 daily transactions.",
-        "Contributed to a reusable AI agent skills repository that standardized workflow automations across multiple client integrations, reducing new project onboarding time by 40%.",
-        "Engineered end-to-end API integration workflows connecting third-party systems with internal orchestration layers, enabling automated agent workflows to integrate with multiple connections.",
-        "Architected subgraph solutions, overseeing the full lifecycle from API analysis to CI/infrastructure setup.",
-        "Enhanced system observability by implementing New Relic flow-tracking instrumentation for reliable operations.",
+        "Implemented GraphQL federation subgraphs and automated AI checkout workflows for major telecom partners, owning the lifecycle from API design to AWS/CI setup and New Relic flow-tracking while processing 1,000+ daily transactions.",
+        "Contributed to the client's reusable AI agent skills repository that standardized automation patterns across client integrations, cutting new project onboarding time by 40%.",
+        "Engineered end-to-end API integration pipelines connecting external third-party services with internal orchestration layers to support multi-step autonomous agent execution.",
       ],
-      tags: [],
+      tags: ["TypeScript", "React", "Node.js", "GraphQL Federation", "AI Agents", "RAG", "MCP", "AWS", "New Relic", "Okta", "CI/CD"],
       images: [],
     },
     {
@@ -265,12 +226,11 @@ const workExperience = {
       location: "United States (remote)",
       type: "Full-time",
       achievements: [
-        "Implemented reusable React interactive forms covering US regulations for Veterans, significantly reducing time spent on digital paperwork.",
-        "Improved Core Web Vitals and React performance through advanced optimization techniques.",
-        "Ensured a11y and WCAG 2.1 AA compliance with mobile-first design patterns.",
-        "Established robust testing strategies with Jest and Playwright, reducing regression bugs by 35%.",
+        "Implemented modern, reusable React interactive forms covering US regulations for Veterans, enabling efficient completion and signing of legal documentation and reducing paperwork turnaround time.",
+        "Improved Core Web Vitals and React rendering performance through targeted bundle and state optimization techniques.",
+        "Ensured WCAG 2.1 AA and a11y compliance with mobile-first design patterns and screen reader-friendly navigation, while establishing Jest and Playwright test suites that cut regression bugs by 35%.",
       ],
-      tags: [],
+      tags: ["TypeScript", "React", "Node.js", "GraphQL", "Turborepo", "Jest", "Playwright", "WCAG 2.1 AA", "a11y", "CI/CD"],
       images: [],
     },
     {
@@ -281,67 +241,63 @@ const workExperience = {
       type: "Full-time",
       achievements: [
         "Architected scalable front-end interfaces for Farfetch's global e-commerce platform, improving SEO and page load performance by 25%.",
-        "Led the complete application rebuild of Liminal Link and contributed to LinkGPT, an AI-powered digital market assistant.",
-        "Implemented automated testing and performance monitoring tools, significantly reducing memory leaks.",
+        "Led the complete application rebuild of Liminal Link as a full-stack engineer, collaborating with UX and data science teams to ship LinkGPT, an AI-powered assistant.",
+        "Implemented automated testing and performance monitoring tools, significantly improving user experience and eliminating memory leaks.",
       ],
-      tags: [],
+      tags: ["TypeScript", "React", "Node.js", "Python", "Flask", "LangChain", "RAG", "GraphQL", "MongoDB", "AWS"],
       images: [],
     },
     {
       company: "DBC Company",
       timeframe: "Aug 2021 – Sep 2022",
-      role: "Senior Frontend Developer",
-      location: "Brazil",
+      role: "Frontend Engineer",
+      location: "Brazil (remote)",
       type: "Full-time",
       achievements: [
-        "Designed front-end application architecture from scratch, influencing product decisions and supporting backend tasks.",
-        "Built Chart.js dashboards that reduced data analysis time by 40% through modern chart types and data export methods.",
-        "Developed responsive applications in React.js with reusable component libraries.",
+        "Designed front-end application architecture from scratch, influencing product decisions, supporting C#/.NET backend tasks, and building reusable React component libraries.",
+        "Built interactive Chart.js reporting dashboards with data export capabilities, reducing internal data analysis time by 40%.",
       ],
-      tags: [],
+      tags: ["React", "TypeScript", "C#", ".NET", "Azure", "Material-UI", "Chart.js", "CI/CD"],
       images: [],
     },
     {
       company: "Gofind",
       timeframe: "Jul 2020 – Aug 2021",
-      role: "Senior Frontend Developer",
-      location: "Brazil",
+      role: "Frontend Engineer",
+      location: "Brazil (remote)",
       type: "Full-time",
       achievements: [
-        "Architected a product/store management platform and a geolocation-based product discovery app.",
-        "Reduced deployment downtime by 50% through GitLab CI/CD integration and automated testing.",
-        "Optimized performance using Clean Architecture, Context API, and Zod form validation.",
+        "Architected two core applications — a product/store management platform and a geolocation-based product discovery app — using Clean Architecture patterns, Context API, and Zod validation.",
+        "Integrated automated testing and code reviews into GitLab CI/CD pipelines, reducing deployment downtime by 50%.",
       ],
-      tags: [],
+      tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "AWS", "GitLab CI/CD", "Zod"],
       images: [],
     },
     {
       company: "SoftExpert",
       timeframe: "Jun 2019 – Jul 2020",
-      role: "Senior Frontend Developer",
-      location: "Brazil",
+      role: "Frontend Engineer",
+      location: "Brazil (on-site)",
       type: "Full-time",
       achievements: [
-        "Engineered a scalable enterprise ERP system with React.js, Redux, and Material-UI.",
-        "Developed core framework components in TypeScript with Formik, ensuring standardized UI/UX patterns.",
-        "Integrated RESTful APIs in collaboration with backend teams, improving API response time by 20%.",
+        "Engineered scalable enterprise ERP modules using React.js, Redux, Material-UI, and Formik.",
+        "Collaborated with backend teams to optimize RESTful API response times by 20%.",
       ],
-      tags: [],
+      tags: ["React", "TypeScript", "Node.js", "Redux", "Material-UI", "SQL", "RESTful APIs", "GitLab CI/CD"],
       images: [],
     },
     {
       company: "TOTVS",
       timeframe: "Jun 2016 – Jun 2019",
-      role: "R&D Engineer → QA Technician → Intern",
-      location: "Joinville, Brazil",
+      role: "R&D Engineer I / QA Technician / Intern",
+      location: "Joinville, Brazil (on-site)",
       type: "Full-time",
       achievements: [
-        "Maintained and evolved core ERP product functionalities across front-end, back-end, and DevOps.",
-        "Led internal Protractor e2e training, improving code quality and reducing production bugs.",
-        "Integrated testing into CI/CD pipelines using Jenkins; monitored static analysis with SonarQube.",
-        "Developed internal frameworks for web application development, enhancing delivery velocity.",
+        "Maintained and evolved core enterprise product functionalities, user CRUD systems, and permission management across front-end, backend, and DevOps.",
+        "Integrated Protractor e2e automation into Jenkins CI/CD pipelines, monitored static code quality via SonarQube, and led internal testing training.",
+        "Developed internal web frameworks and standardized UI components across multiple teams, accelerating delivery and reducing technical debt.",
       ],
-      tags: [],
+      tags: ["React", "TypeScript", "Angular.js", "Java", "Node.js", "SQL", "Jenkins", "SonarQube", "Docker", "Protractor"],
       images: [],
     },
   ],
@@ -349,7 +305,7 @@ const workExperience = {
     {
       institution: "Pontifícia Universidade Católica do Paraná",
       degree: "Postgraduate — Software Architecture, Data Science & Cybersecurity",
-      timeframe: "Apr 2025 – Apr 2026",
+      timeframe: "On hold",
     },
     {
       institution: "UNINTER Centro Universitário Internacional",
@@ -371,7 +327,7 @@ const work: Work = {
   label: "Work",
   title: "Work Experience",
   description:
-    "Architecture, frontend, backend, AI, and DevOps — real-world notes from a Full Stack Web Developer & AI Engineer",
+    "Architecture, frontend, backend, AI, and DevOps — real-world notes from a Senior Full-Stack & AI Engineer",
 };
 
 const projects: Work = {

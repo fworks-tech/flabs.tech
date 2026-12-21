@@ -76,6 +76,23 @@ describe('Header', () => {
     expect(homeLink).toHaveAttribute('href', '/');
   });
 
+  it('exposes aria-expanded and aria-controls on the hamburger', async () => {
+    const { default: userEvent } = await import('@testing-library/user-event');
+    const ue = userEvent.setup();
+
+    render(<Header />, { wrapper: Wrapper });
+    expect(openMenu()).toHaveAttribute('aria-expanded', 'false');
+
+    await ue.click(openMenu());
+
+    const closeButton = screen.getByRole('button', { name: /close navigation menu/i });
+    expect(closeButton).toHaveAttribute('aria-expanded', 'true');
+    // Mantine derives the dropdown id from the Popover `id` and points
+    // aria-controls at it while open.
+    expect(closeButton).toHaveAttribute('aria-controls', 'mobile-navigation-menu-dropdown');
+    expect(document.getElementById('mobile-navigation-menu-dropdown')).toBeInTheDocument();
+  });
+
   it('closes the menu when a nav link is clicked', async () => {
     const { default: userEvent } = await import('@testing-library/user-event');
     const ue = userEvent.setup();

@@ -23,7 +23,7 @@ export function Projects({ range, exclude }: ProjectsProps) {
     : sortedProjects;
 
   return (
-    <Stack gap="xl" mb="40" px="lg">
+    <Stack gap="xl" mb="40" px={{ base: "xs", sm: "lg" }}>
       {displayedProjects.map((post, index) => (
         <ProjectCard
           priority={index < 2}

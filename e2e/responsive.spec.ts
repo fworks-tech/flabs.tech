@@ -34,6 +34,43 @@ test.describe("mobile viewport (375px)", () => {
   }
 });
 
+test.describe("narrow, tablet and landscape viewports", () => {
+  const cases = [
+    { label: "320px phone", width: 320, height: 640, mobileNav: true },
+    { label: "tablet portrait 768px", width: 768, height: 1024, mobileNav: false },
+    { label: "phone landscape 812x375", width: 812, height: 375, mobileNav: false },
+  ];
+
+  for (const { label, width, height, mobileNav } of cases) {
+    test(`${label} has no horizontal overflow and shows the right nav`, async ({ page }) => {
+      await page.setViewportSize({ width, height });
+
+      for (const route of staticRoutes) {
+        await page.goto(route);
+        const scrollWidth = await page.evaluate(() => document.documentElement.scrollWidth);
+        expect(scrollWidth, `${route} overflows at ${width}px`).toBeLessThanOrEqual(width);
+
+        if (mobileNav) {
+          await expect(page.locator('[aria-label="Open navigation menu"]')).toBeVisible();
+        } else {
+          await expect(page.locator("header")).toBeVisible();
+        }
+      }
+    });
+  }
+
+  test("320px uses tight main gutters", async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 640 });
+    await page.goto("/");
+    const paddingLeft = await page.evaluate(() => {
+      const main = document.querySelector("main#main-content");
+      return main ? window.getComputedStyle(main).paddingLeft : null;
+    });
+    // --mantine-spacing-sm (12px), not the desktop --mantine-spacing-lg (20px)
+    expect(paddingLeft).toBe("12px");
+  });
+});
+
 test.describe("dark mode toggle", () => {
   for (const route of staticRoutes) {
     test(`${route} switches theme on toggle click`, async ({ page }) => {

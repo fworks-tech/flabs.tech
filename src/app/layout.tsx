@@ -1,4 +1,5 @@
 import "@mantine/core/styles.css";
+import "@mantine/carousel/styles.css";
 import "@/styles/custom.css";
 
 import { ColorSchemeScript, mantineHtmlProps } from "@mantine/core";
@@ -96,8 +97,8 @@ export default function RootLayout({
 
           <SkipLink />
           <Header />
-          <main 
-            style={{ flex: 1, width: "100%", padding: "var(--mantine-spacing-lg)" }}
+          <main
+            style={{ flex: 1, width: "100%" }}
             id="main-content"
           >
             {children}

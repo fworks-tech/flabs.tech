@@ -19,7 +19,7 @@ Live at **[flabs.tech](https://flabs.tech)**
 ### Pages
 - **Home** — Split hero with animated headline + CTAs, 3-column project grid, recent posts section
 - **Work** — Professional experience timeline: 8 roles across 7 companies in the USA, Europe, and Brazil, plus education
-- **Projects** — Featured projects with MDX detail pages and GitHub links, sourced from the fworks-tech GitHub profile: Agenthood, Agenthood Site, ArXiv Manager, atlaslink, HashEyes, LogRoute, flabs.tech
+- **Projects** — Featured projects with MDX detail pages and GitHub links, sourced from the fworks-tech GitHub profile: Agenthood, Agenthood Site, ArXiv Manager, atlaslink, ChainTelescope, LogRoute, flabs.tech
 - **Blog** — Engineering blog with MDX posts on GraphQL Federation, multi-agent AI, and skills registries
 - **About** — Full professional bio, location, social links, and skill tags across Frontend · Backend & APIs · AI & Agents
 - **Quiz (DevSprint)** — Timed dev-trivia game: 20s per question, streaks, achievements, weekly leaderboard (Upstash Redis), referral sharing

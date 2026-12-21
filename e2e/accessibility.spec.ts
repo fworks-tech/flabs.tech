@@ -40,20 +40,19 @@ test.describe("a11y", () => {
     });
   }
 
-  // TODO: re-enable after Mantine focus-trap audit
-  // test("keyboard navigation works on all pages", async ({ page }) => {
-  //   for (const { path, label } of routes) {
-  //     await page.goto(path);
-  //     await page.keyboard.press("Tab");
-  //     let previousFocused = await page.evaluate(() => document.activeElement?.tagName);
-  //     for (let i = 0; i < 20; i++) {
-  //       await page.keyboard.press("Tab");
-  //       const currentFocused = await page.evaluate(() => document.activeElement?.tagName);
-  //       expect(currentFocused).toBeDefined();
-  //     }
-  //     console.log(`✓ ${label} keyboard navigation OK`);
-  //   }
-  // });
+  test("keyboard navigation moves focus through interactive elements", async ({ page }) => {
+    await page.goto("/");
+
+    for (let i = 0; i < 15; i++) {
+      await page.keyboard.press("Tab");
+      const focused = await page.evaluate(() => {
+        const el = document.activeElement as HTMLElement | null;
+        return el ? { tag: el.tagName, label: el.getAttribute("aria-label") ?? el.textContent?.trim() } : null;
+      });
+      expect(focused, `tab ${i + 1} lost focus`).not.toBeNull();
+      expect(focused!.tag, `tab ${i + 1} landed on ${focused!.tag}`).not.toBe("BODY");
+    }
+  });
 
   test("all interactive elements have visible focus indicator", async ({ page }) => {
     await page.goto("/");
@@ -70,14 +69,13 @@ test.describe("a11y", () => {
     expect(focusStyle).toContain("rgb"); // outline-color set
   });
 
-  // TODO: re-enable after dimmed color tokens are updated to pass WCAG AA on both color schemes
-  // test("text has sufficient color contrast", async ({ page }) => {
-  //   await page.goto("/");
-  //   const results = await new AxeBuilder({ page })
-  //     .withRules(["color-contrast"])
-  //     .analyze();
-  //   expect(results.violations).toEqual([]);
-  // });
+  test("text has sufficient color contrast", async ({ page }) => {
+    await page.goto("/");
+    const results = await new AxeBuilder({ page })
+      .withRules(["color-contrast"])
+      .analyze();
+    expect(results.violations).toEqual([]);
+  });
 
   test("pages have main landmark", async ({ page }) => {
     for (const { path, label } of routes) {
